@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 185" width="1200" height="185" role="img" aria-label="Core Capabilities: UI/UX &amp; Brand Systems, Web &amp; Mobile Products, Data Analytics &amp; Automation">
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <!-- Pillar 01 -->
+    <g transform="translate(2 4)">
+      <rect x="0" y="0" width="380" height="176" rx="16" fill="#101310" stroke="#222922" stroke-width="1.5" />
+      <rect x="24" y="22" width="42" height="24" rx="6" fill="#161B16" stroke="#2B352B" />
+      <text x="45" y="38" font-size="11" font-weight="700" fill="#B8F500" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">01</text>
+      <circle cx="344" cy="34" r="5" fill="#B8F500" opacity="0.85" />
+      <text x="24" y="74" font-size="18" font-weight="800" fill="#F5F7F2" letter-spacing="-0.3">UI/UX &amp; Brand Systems</text>
+      <text x="24" y="102" font-size="13" fill="#9EA89E">User flows, modular design systems,</text>
+      <text x="24" y="122" font-size="13" fill="#9EA89E">and corporate visual identities built</text>
+      <text x="24" y="142" font-size="13" fill="#9EA89E">directly from on-site partner research.</text>
+    </g>
+
+    <!-- Pillar 02 -->
+    <g transform="translate(410 4)">
+      <rect x="0" y="0" width="380" height="176" rx="16" fill="#101310" stroke="#222922" stroke-width="1.5" />
+      <rect x="24" y="22" width="42" height="24" rx="6" fill="#161B16" stroke="#2B352B" />
+      <text x="45" y="38" font-size="11" font-weight="700" fill="#B8F500" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">02</text>
+      <rect x="338" y="28" width="12" height="12" rx="3" fill="none" stroke="#B8F500" stroke-width="2" />
+      <text x="24" y="74" font-size="18" font-weight="800" fill="#F5F7F2" letter-spacing="-0.3">Web &amp; Mobile Products</text>
+      <text x="24" y="102" font-size="13" fill="#9EA89E">Fullstack web applications, custom LMS</text>
+      <text x="24" y="122" font-size="13" fill="#9EA89E">portals, room booking workflows, and</text>
+      <text x="24" y="142" font-size="13" fill="#9EA89E">responsive operational dashboards.</text>
+    </g>
+
+    <!-- Pillar 03 -->
+    <g transform="translate(818 4)">
+      <rect x="0" y="0" width="380" height="176" rx="16" fill="#101310" stroke="#222922" stroke-width="1.5" />
+      <rect x="24" y="22" width="42" height="24" rx="6" fill="#161B16" stroke="#2B352B" />
+      <text x="45" y="38" font-size="11" font-weight="700" fill="#F4D06F" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">03</text>
+      <path d="M 336 39 L 341 34 L 345 36 L 352 28" fill="none" stroke="#F4D06F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="24" y="74" font-size="18" font-weight="800" fill="#F5F7F2" letter-spacing="-0.3">Data &amp; Automation</text>
+      <text x="24" y="102" font-size="13" fill="#9EA89E">Clinical dataset analysis, rule-based</text>
+      <text x="24" y="122" font-size="13" fill="#9EA89E">schedule generators, and automated</text>
+      <text x="24" y="142" font-size="13" fill="#9EA89E">reporting pipelines replacing manual ops.</text>
+    </g>
+  </g>
+</svg>

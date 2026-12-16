@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="1200" height="130" role="img" aria-label="Have an Operational Bottleneck to Solve? Visit portofolio-joess.vercel.app">
+  <defs>
+    <linearGradient id="footer-ribbon-light" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6E9900" stop-opacity="0" />
+      <stop offset="48%" stop-color="#6E9900" stop-opacity="0.34" />
+      <stop offset="85%" stop-color="#C99524" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#C99524" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="126" rx="18" fill="#F6F6F1" stroke="#DCE0D4" stroke-width="2" />
+  <path d="M 380 128 C 560 95, 720 35, 960 22 C 1070 16, 1150 28, 1198 46" fill="none" stroke="url(#footer-ribbon-light)" stroke-width="4" stroke-linecap="round" />
+
+  <g font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="44" y="56" font-size="23" font-weight="800" fill="#0C0F0C" letter-spacing="-0.4">Have an</text>
+    <rect x="144" y="29" width="156" height="36" fill="#B8F500" stroke="#7BA300" stroke-width="1.5" />
+    <circle cx="144" cy="29" r="3" fill="#4A6600" />
+    <circle cx="300" cy="65" r="3" fill="#4A6600" />
+    <text x="222" y="56" font-size="22" font-weight="800" fill="#080A08" text-anchor="middle" letter-spacing="-0.4">Operational</text>
+    <text x="312" y="56" font-size="23" font-weight="800" fill="#0C0F0C" letter-spacing="-0.4">Bottleneck to Solve?</text>
+
+    <text x="44" y="92" font-size="13" fill="#5A635A" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+      Bandung, Indonesia  •  Open for product builds, UI/UX &amp; automation
+    </text>
+
+    <!-- Right CTA Pill -->
+    <rect x="876" y="40" width="280" height="48" rx="12" fill="#0C0F0C" />
+    <text x="1016" y="69" font-size="14" font-weight="800" fill="#B8F500" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+      portofolio-joess.vercel.app ↗
+    </text>
+  </g>
+</svg>
