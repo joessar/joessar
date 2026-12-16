@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://portofolio-joess.vercel.app">
+  <a href="https://portofolio-joess.vercel.app/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
@@ -9,8 +9,11 @@
 </p>
 
 <p align="center">
-  <a href="https://portofolio-joess.vercel.app">
+  <a href="https://portofolio-joess.vercel.app/">
     <img src="https://img.shields.io/badge/Live_Portfolio-portofolio--joess.vercel.app-B8F500?style=for-the-badge&logo=vercel&logoColor=080A08&labelColor=101310" alt="Live Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/moch-yussar-rizky-681561308">
+    <img src="https://img.shields.io/badge/LinkedIn-Moch._Yussar_Rizky-101310?style=for-the-badge&logo=linkedin&logoColor=B8F500&labelColor=080A08" alt="LinkedIn" />
   </a>
   <a href="https://github.com/joessar/Portofolio">
     <img src="https://img.shields.io/badge/Portfolio_Repo-joessar%2FPortofolio-101310?style=for-the-badge&logo=github&logoColor=B8F500&labelColor=080A08" alt="Portfolio Repository" />
@@ -19,10 +22,7 @@
     <img src="https://img.shields.io/badge/Email-rizkyyussar%40gmail.com-101310?style=for-the-badge&logo=gmail&logoColor=B8F500&labelColor=080A08" alt="Email" />
   </a>
   <img src="https://img.shields.io/badge/Based_in-Bandung,_ID-101310?style=for-the-badge&logo=googlemaps&logoColor=B8F500&labelColor=080A08" alt="Based in Bandung, ID" />
-  <!-- Uncomment & ganti URL di bawah setelah link sosmed siap:
-  <a href="https://linkedin.com/in/YOUR-HANDLE">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-101310?style=for-the-badge&logo=linkedin&logoColor=B8F500&labelColor=080A08" alt="LinkedIn" />
-  </a>
+  <!-- Uncomment & ganti URL di bawah setelah Instagram siap:
   <a href="https://instagram.com/YOUR-HANDLE">
     <img src="https://img.shields.io/badge/Instagram-Follow-101310?style=for-the-badge&logo=instagram&logoColor=B8F500&labelColor=080A08" alt="Instagram" />
   </a>
